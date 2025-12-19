@@ -1,7 +1,7 @@
 # **BiomeMastery Wiki**
 
 <p align="center">
-  <img width="256" height="256" alt="BM logo" src="https://github.com/user-attachments/assets/bc924b4e-5dda-4f4a-9500-e383a8091ce0" />
+  <img width="256" height="256" alt="BM logo" src="https://i.ibb.co/rRcgTFQJ/516-transparent-logo.png" />
 </p>  
 <p align="center">
 Welcome to the Wiki! It covers the plugins commands, permissions and configuration. It will guide you through how to customise your rewards, effects and biomes correctly.
