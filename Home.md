@@ -8,7 +8,7 @@ Welcome to the Wiki! It covers the plugins commands, permissions and configurati
 If I have missed anything, or if you have any questions please reach out to me!
 </p>  
 
-**Spigot Page**: [https://www.spigotmc.org](https://www.spigotmc.org/)  
+**Spigot Page**: [https://www.spigotmc.org/resources/biomemastery.130906/](https://www.spigotmc.org/resources/biomemastery.130906/)  
 
 ## Support
 1. [My Discord](https://discord.com/users/152044111153594369)  
