@@ -18,13 +18,15 @@ To use file storage, set "enabled" to false:
       update_interval: 360
       command_cooldown: 5
       plugin_update_notification: true
+      levelup_sound: BLOCK_AMETHYST_CLUSTER_BREAK
 
 ___
 ### Update interval
     update_interval: 360 
 Default: 60  
 Specify how often you want players data to be updated. Basically how often they are checked for being inside a valid biome, and how often they are checked for levelling up.
-The lower the time, the less delay in rewards being given, but the more pressure of your server.
+The lower the time, the less delay in rewards being given, but the more pressure of your server.  
+This will also set the update delay for PAPI placeholders.
 
 ___
 ### Command cooldown
@@ -40,6 +42,13 @@ ___
 Default: true  
 Do you want there to be notifications when there is an update available?  
 This includes one sent in console on server startup, and one sent to admins when they log in.
+
+___
+### Level Up Sound
+    levelup_sound: BLOCK_AMETHYST_CLUSTER_BREAK
+Default: null  
+If you would like a sound to be played when a player levels up in a biome, set one here. If you do not want a sound, set to `null`.  
+Find valid sounds here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
 
 ___
 ### Biomes per page
