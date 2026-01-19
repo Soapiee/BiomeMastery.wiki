@@ -8,18 +8,21 @@ If you need a clean copy of the file, get it [here](https://github.com/Soapiee/B
 
     FREEFOOD:
       friendly_name: "&aFree Food"
+      activation_sound: BLOCK_ANVIL_LAND
       effect_conflicts:
         - LAVASWIMMER
 | Field  | Description |
 | ------------- | ------------- |
 | `FREEFOOD:` | This must be a valid type, in CAPITALS |
 | `friendly_name` | You may use Minecraft colour codes, and hex codes here (`"#01d54aHello World"`). This is the name that players will see, name it whatever you want. |
+| `activation_sound` | If you would like a sound to be played when the effect is activated, enter it here. Set to `null` if you do not want one. Find valid [sounds here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) |
 | `effect_conflicts:` | Leave it empty if you do not want any `effect_conflicts: []`. You must list valid effects here |
 
 ## Effect Specific Formats
 ### FREEFOOD
     FREEFOOD:
       friendly_name: "&aFree Food"
+      activation_sound: null
       cooldown: 10 #
       hunger_to_restore: 1
       effect_conflicts: []
@@ -33,6 +36,7 @@ ___
 ### SPEEDSWIMMER
     SPEEDSWIMMER:
       friendly_name: "&bSpeed Swimmer"
+      activation_sound: null
       speed: 0.4
       effect_conflicts: []
   
@@ -44,6 +48,7 @@ ___
 ### LAVASWIMMER
     LAVASWIMMER:
       friendly_name: "&6Lava Swimmer"
+      activation_sound: null
       speed: 10
       effect_conflicts: []
   
