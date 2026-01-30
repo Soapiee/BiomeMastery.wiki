@@ -17,6 +17,8 @@ If the message is not listed here, there are no intergrated placeholders availab
 | Field  | Available placeholders |
 | --- | --- |
 | `data_error` | `%player_name%` |
+| `data_save_error` | `%player_name%` |
+| `missing_reward` | `%biome%` |
 | `admin_set_level` | `%biome%`, `%level%` |
 | `admin_added_level` | `%biome%`, `%level_formatted%` |
 | `admin_removed_level` | `%biome%`, `%level_formatted%` |
@@ -24,6 +26,10 @@ If the message is not listed here, there are no intergrated placeholders availab
 | `admin_added_progress` | `%biome%`, `%progress%` |
 | `admin_removed_progress` | `%biome%`, `%progress%` |
 | `admin_reset_biome` | `%biome%` |
+| `invalid_reward` | `%biome%`, `%invalid_field%` |
+| `invalid_field_reward_type` | `%biome%`, `%config_level%` |
+| `invalid_field_sound` | `%input%` |
+| `invalid_field_effect_conflict` | `%input%`, `%effect%` |
 | `player_help` | `%%cmd_label%` |
 | `player_invalid_biome` | `%biome%` |
 | `player_invalid_number` | `%input%`, `%total_pages%` |
