@@ -159,7 +159,7 @@ Any Biome that is not specifically defined, will have the rewards that you confi
 | `reward_type:` | Valid Types: `potion`, `effect`, `command`, `permission`, `item`, `currency`, `experience`, and `null` |
 | `reward_item:` | The actual reward. The format is different here, depending on the reward_type |
 
-## Reward Specific Formats
+## Rewards
 ### Potion
 <details><summary>Example 1</summary>
     <pre>
