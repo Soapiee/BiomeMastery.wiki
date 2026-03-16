@@ -9,7 +9,6 @@ If you need a clean copy of the config, get it [here](https://github.com/Soapiee
       slot: 4
       lore:
         - ""
-        - "&%progress_bar%"
 
 | Field  | Description | Default |
 | ------------- | ------------- | ------------- |
@@ -73,7 +72,8 @@ These are the settings and icons that are shown in the every page.
 | `%level%` | `default_biome_icon`, `default_reward_icon` and specifically defined biomes | Returns the players current level of that biome |
 | `%reward%` | `default_reward_icon` | Shows the reward string |
 | `%reward_status%` | `default_reward_icon` | Returns if the player can or cannot claim this reward. If the reward has been reached and its multi-use, it will display if the reward is active or not |
-| `%progress%` | `default_biome_icon` and specifically defined biomes | Shows a progress bar of their current level |
+| `%progress%` | `default_biome_icon` and specifically defined biomes | Shows the progress value of their current level |
+| `%progress_bar%` | `default_biome_icon` and specifically defined biomes | Shows a progress bar of their current level |
 
 ___
 # Specific Biome Icons
@@ -94,3 +94,16 @@ Here you can change individual icons for specific biomes. Set this in the "biome
         levels:
           ...
 
+___
+# Textures
+This is an example of how to use a texture/custom head as an icon
+
+    next_page:
+      type: texture
+      value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTBjYmRhYmI3MmE3ZmExZGZkNTk4NTQ1YmNmNGRhNTNhM2FmNzRhYzhhNzM5ZDM5Yzk2ZWFhNDc1YTA5YzJkNyJ9fX0=
+      display_name: "&eNext Page (%next_page_number%)"
+      slot: 50
+
+This is an example of a website where you can browse custom heads and one that gives you the full texture string: https://minecraft-heads.com/custom-heads/head/125501-arrow-right
+On this website you would want to copy the text in the "value" box.
+___
