@@ -183,7 +183,7 @@ Any Biome that is not specifically defined, will have the rewards that you confi
 | Field  | Description |
 | ------------- | ------------- |
 | `type:` | Valid options: `multi-use` or `singular` |
-| `reward_item:` | `POTION:AMPLIFIER` Find valid [Potions here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html) |
+| `reward_item:` | `POTION:AMPLIFIER` Find valid [1.16 - 1.20 Potions here](https://helpch.at/docs/1.16.5/org/bukkit/potion/PotionType.html) or [1.21+ Potions here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html) |
 
 ___  
 ### Effect
