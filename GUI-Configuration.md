@@ -104,6 +104,6 @@ This is an example of how to use a texture/custom head as an icon
       display_name: "&eNext Page (%next_page_number%)"
       slot: 50
 
-This is an example of a website where you can browse custom heads and one that gives you the full texture string: https://minecraft-heads.com/custom-heads/head/125501-arrow-right
+This is an example of a website where you can browse custom heads and one that gives you the full texture string: https://minecraft-heads.com/custom-heads/head/125501-arrow-right  
 On this website you would want to copy the text in the "value" box.
 ___
