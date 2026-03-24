@@ -1,6 +1,6 @@
-If you need a clean copy, get it [here](https://github.com/Soapiee/BiomeMastery/blob/master/src/main/resources/messages.yml)
+If you need a clean copy, get it [here](https://github.com/Soapiee/BiomeMastery/tree/master/src/main/resources/language)
 
-Leave any field blank if you do not want to remove the message: `no_permission: ""`  
+Leave any field blank if you want to remove the message: `no_permission: ""`  
 
 # Colors
 You may use Minecraft color codes, and hex codes.  
