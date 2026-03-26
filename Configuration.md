@@ -18,6 +18,7 @@ To use file storage, set "enabled" to false:
       update_interval: 360
       command_cooldown: 5
       plugin_update_notification: true
+      language: lang_en
       levelup_sound: BLOCK_AMETHYST_CLUSTER_BREAK
 
 ___
@@ -42,6 +43,13 @@ ___
 Default: true  
 Do you want there to be notifications when there is an update available?  
 This includes one sent in console on server startup, and one sent to admins when they log in.
+
+___
+### Language
+    language: lang_nl
+Default: `lang_en`  
+Valid languages: `lang_en`, `lang_es`, `lang_nl`, `lang_fr`, `lang_de`  
+[Added in version 1.0.8]
 
 ___
 ### Level Up Sound
