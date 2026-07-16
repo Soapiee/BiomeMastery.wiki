@@ -4,7 +4,7 @@
 3. `LAVASWIMMER` [🔗](https://github.com/Soapiee/BiomeMastery/wiki/Effects#lavaswimmer)
 
 # General Format
-If you need a clean copy of the file, get it [here](https://github.com/Soapiee/BiomeMastery/blob/master/src/main/resources/effects.yml)  
+If you need a clean copy of the file, get it [here](https://github.com/Soapiee/BiomeMastery/blob/master/core/src/main/resources/effects.yml)  
 
     FREEFOOD:
       friendly_name: "&aFree Food"
