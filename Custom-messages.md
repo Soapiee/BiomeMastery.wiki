@@ -1,4 +1,4 @@
-If you need a clean copy, get it [here](https://github.com/Soapiee/BiomeMastery/tree/master/src/main/resources/language)
+If you need a clean copy, get it [here](https://github.com/Soapiee/BiomeMastery/tree/master/core/src/main/resources/language)
 
 Leave any field blank if you want to remove the message: `no_permission: ""`  
 
