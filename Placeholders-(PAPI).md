@@ -1,4 +1,3 @@
-# Placeholders
 | Placeholder | Example | Description |
 | --- | --- | --- |
 | `%biomemastery_{BIOME}_level%` | `%biomemastery_plains_level%`  `%biomemastery_nether_wastes_level%` | Returns the players level for the specified biome |
