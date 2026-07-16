@@ -1,4 +1,4 @@
-If you need a clean copy of the config, get it [here](https://github.com/Soapiee/BiomeMastery/blob/master/src/main/resources/config.yml)
+If you need a clean copy of the config, get it [here](https://github.com/Soapiee/BiomeMastery/blob/master/core/src/main/resources/config.yml)
 
 # Database intergration (MySQL)
 
