@@ -1,4 +1,4 @@
-# Effects  
+# Available Effects  
 1. `FREEFOOD` [🔗](https://github.com/Soapiee/BiomeMastery/wiki/Effects#freefood)
 2. `SPEEDSWIMMER` [🔗](https://github.com/Soapiee/BiomeMastery/wiki/Effects#speedswimmer)
 3. `LAVASWIMMER` [🔗](https://github.com/Soapiee/BiomeMastery/wiki/Effects#lavaswimmer)
