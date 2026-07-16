@@ -20,6 +20,8 @@ If you need a clean copy of the file, get it [here](https://github.com/Soapiee/B
 
 ## Effect Specific Formats
 ### FREEFOOD
+Restores food to the player. You can set the amount of food to be given, and how often it should be applied.  
+
     FREEFOOD:
       friendly_name: "&aFree Food"
       activation_sound: null
@@ -34,6 +36,8 @@ If you need a clean copy of the file, get it [here](https://github.com/Soapiee/B
 
 ___
 ### SPEEDSWIMMER
+This allows the player to swim faster in **water** only.  
+
     SPEEDSWIMMER:
       friendly_name: "&bSpeed Swimmer"
       activation_sound: null
@@ -46,6 +50,8 @@ ___
 
 ___
 ### LAVASWIMMER
+This allows the player to swim faster in **lava**.  
+
     LAVASWIMMER:
       friendly_name: "&6Lava Swimmer"
       activation_sound: null
