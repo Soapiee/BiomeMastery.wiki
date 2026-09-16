@@ -74,3 +74,4 @@ If the message is not listed here, there are no intergrated placeholders availab
 | `progress_removed` | `%player_name%`, `%progress%`, `%biome%` |
 | `progress_remove_error` | `%player_name%`, `%progress%` |
 | `reset_player_biome` | `%player_name%`, `%biome%` |
+| `admin_version` | `%version%` |
