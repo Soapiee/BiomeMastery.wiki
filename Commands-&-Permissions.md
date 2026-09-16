@@ -13,6 +13,7 @@
 | Command | Permission | Description | Default |
 | --- | --- | --- | --- |
 | /abiome | `biomemastery.admin` | Allows access to the command | op |
+| /abiome version | | Returns the current plugin version | |
 | /abiome list worlds | | Lists all the enabled worlds | |
 | /abiome enable\|disable [world] | | Adds/Removes the world from the config. The server must be restarted for it to take effect | |
 | /abiome list biomes | | Lists all the enabled biomes | |
